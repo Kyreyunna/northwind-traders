@@ -6,6 +6,7 @@ public class App {
         String password = System.getenv("DB_PASSWORD");
 //        System.out.println(password);
 
+
 //        if(password)
     }
 }
